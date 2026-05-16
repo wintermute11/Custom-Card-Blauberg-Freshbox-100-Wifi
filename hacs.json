@@ -1,0 +1,13 @@
+{
+  "name": "Blauberg Fan Card",
+  "codeowners": ["@arminbock"],
+  "content_in_root": false,
+  "filename": "blauberg-fan-card.js",
+  "homeassistant": "2024.1.0",
+  "render_readme": true,
+  "documentation": "https://github.com/arminbock/lovelace-blauberg-fan-card",
+  "issue_tracker": "https://github.com/arminbock/lovelace-blauberg-fan-card/issues",
+  "requirements": [],
+  "zip_release": true,
+  "domains": ["fan"]
+}
