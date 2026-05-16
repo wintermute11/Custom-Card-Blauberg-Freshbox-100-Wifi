@@ -1,12 +1,12 @@
 {
   "name": "Blauberg Fan Card",
-  "codeowners": ["@arminbock"],
+  "codeowners": ["wintermute11"],
   "content_in_root": false,
   "filename": "blauberg-fan-card.js",
   "homeassistant": "2024.1.0",
   "render_readme": true,
-  "documentation": "https://github.com/arminbock/lovelace-blauberg-fan-card",
-  "issue_tracker": "https://github.com/arminbock/lovelace-blauberg-fan-card/issues",
+  "documentation": "https://github.com/wintermute11/Custom-Card-Blauberg-Freshbox-100-Wifi",
+  "issue_tracker": "https://github.com/wintermute11/Custom-Card-Blauberg-Freshbox-100-Wifi/issues",
   "requirements": [],
   "zip_release": true,
   "domains": ["fan"]
