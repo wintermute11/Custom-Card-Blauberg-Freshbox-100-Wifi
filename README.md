@@ -6,7 +6,7 @@ Eine Custom Lovelace Card für die Blauberg Wifi Lüftungsanlage.
 
 1. HACS öffnen
 2. Frontend → Custom Repositories
-3. URL einfügen: `https://github.com/DEIN-USERNAME/lovelace-blauberg-fan-card`
+3. URL einfügen: `https://github.com/wintermute11/Custom-Card-Blauberg-Freshbox-100-Wifi"
 4. "Lovelace" wählen → Erstellen
 5. Blauberg Fan Card installieren
 6. Home Assistant neu starten
